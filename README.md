@@ -67,7 +67,7 @@ I like infrastructure that is boring in the best way: repeatable, observable, re
 
 ## `$ cat current_work.log`
 
-Currently working as a **Cloud & AI Infrastructure Engineer** at Stealth AI, designing and operating scalable AI/ML and GPU-based workloads across **AWS**, **GCP**, **RunPod**, and **Vast.ai**.
+Currently working as a **Cloud DevOps & AI Infrastructure Engineer** at Stealth AI, designing and operating scalable AI/ML and GPU-based workloads across **AWS**, **GCP**, **RunPod**, **Modal**, and **Vast.ai**.
 Stealth AI is a Singapore-based AI R&D Lab building Generative AI, blockchain, digital-twin, and real-time agentic AI technologies for Education, financials and creative world.
 
 My work sits at the intersection of cloud platforms, DevOps automation, security, AI compute, and blockchain infrastructure.
@@ -103,7 +103,6 @@ My work sits at the intersection of cloud platforms, DevOps automation, security
 
 ### 🔁 CI/CD, GitOps & MLOps
 
-![Jenkins](https://img.shields.io/badge/Jenkins-%23D24939.svg?style=for-the-badge&amp;logo=jenkins&amp;logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-%23EF7B4D.svg?style=for-the-badge&amp;logo=argo&amp;logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232088FF.svg?style=for-the-badge&amp;logo=github-actions&amp;logoColor=white)
 ![TeamCity](https://img.shields.io/badge/TeamCity-%23000000.svg?style=for-the-badge&amp;logo=teamcity&amp;logoColor=white)
@@ -127,7 +126,6 @@ My work sits at the intersection of cloud platforms, DevOps automation, security
 
 ![Vault](https://img.shields.io/badge/HashiCorp_Vault-%23000000.svg?style=for-the-badge&amp;logo=vault&amp;logoColor=white)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&amp;logo=aqua&amp;logoColor=white)
-![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=for-the-badge&amp;logo=snyk&amp;logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&amp;logo=sonarqube&amp;logoColor=white)
 ![Falco](https://img.shields.io/badge/Falco-00AEC7?style=for-the-badge&amp;logo=falco&amp;logoColor=white)
 
@@ -149,14 +147,14 @@ My work sits at the intersection of cloud platforms, DevOps automation, security
 ## `$ cat experience.log`
 
 <details>
-<summary><b>🧠 Stealth AI · Cloud & AI Infrastructure Engineer · Singapore (Remote)</b></summary>
+<summary><b>🧠 Stealth AI · Cloud DevOps & AI Infrastructure Engineer · Singapore / Lahore (Hybrid)</b></summary>
 
 <br>
 
 > AI R&D lab building generative AI, blockchain, digital-twin, and real-time agentic technologies
 
-- Architect secure, scalable multi-cloud infrastructure across **AWS, GCP, RunPod & Vast.ai** for AI/ML, GPU-intensive, and blockchain workloads
-- Operate **Kubernetes & Amazon EKS** platforms and automate infrastructure and delivery using **Terraform, GitHub Actions, Jenkins, Python & Bash**
+- Architect secure, scalable multi-cloud infrastructure across **AWS, GCP, RunPod, Modal & Vast.ai** for AI/ML, GPU-intensive, and blockchain workloads
+- Operate **Kubernetes & Amazon EKS** platforms and automate infrastructure and delivery using **Terraform, GitHub Actions, Python & Bash**
 - Conduct **AWS security audits** across IAM, networking, encryption, storage, secrets, logging, and configuration risks
 - Embed **shift-left security** with SAST, SCA, dependency and container scanning, and security quality gates
 - Improve **CI/CD build and deployment times**, strengthen observability with **Prometheus, Grafana & Loki**, and drive **FinOps** through rightsizing, workload scheduling, and cloud/GPU cost optimization
@@ -164,7 +162,7 @@ My work sits at the intersection of cloud platforms, DevOps automation, security
 </details>
 
 <details>
-<summary><b>🏢 i2c Inc. · Cloud DevOps / Platform Engineering · California, US</b></summary>
+<summary><b>🏢 i2c Inc. · Cloud DevOps / Platform Engineering · Lahore, Pakistan (HQ California, US)</b></summary>
 
 <br>
 
@@ -271,7 +269,7 @@ My work sits at the intersection of cloud platforms, DevOps automation, security
 </details>
 
 <details>
-<summary><b>🎤 TEDxCOMSATS Islamabad · Founder & 2X Organizer · Dec 2022 – Jan 2025</b></summary>
+<summary><b>🎤 TEDxCUI (COMSATS Islamabad) · Founder, Organizer & Team Mentor · Dec 2022 – Jan 2025</b></summary>
 
 <br>
 
