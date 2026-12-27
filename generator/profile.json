@@ -1,0 +1,153 @@
+{
+  "name": "Shahzaneer Ahmed",
+  "tagline": "The code ships itself. I just design & build the track.",
+  "site": "shahzaneer.com",
+  "call_to_action": {
+    "title": "Want the full story?",
+    "text": "This page is the trailer. The whole journey is on my site.",
+    "button": "Explore shahzaneer.com",
+    "highlights": [
+      {"icon": "doc", "color": "blue", "title": "Case studies"},
+      {"icon": "chain", "color": "violet", "title": "Projects"},
+      {"icon": "clock", "color": "orange", "title": "Full journey"},
+      {"icon": "bot", "color": "green", "title": "Two mini games"}
+    ]
+  },
+  "titles": ["Cloud DevSecOps Engineer", "Platform Engineer", "Site Reliability Engineer"],
+
+  "train": {
+    "containers": [
+      {"name": "Cloud", "icon": "googlecloud", "color": "#0A6C9F"},
+      {"name": "CI/CD", "icon": "githubactions", "color": "#2F7D0A"},
+      {"name": "K8s", "icon": "kubernetes", "color": "#2C5FC4"},
+      {"name": "Security", "icon": "shield", "color": "#B3352F"},
+      {"name": "AI / GPU", "icon": "nvidia", "color": "#6D4AD8"}
+    ],
+    "stations": [
+      {"name": "Linux", "text": "RHEL and Shell", "icons": ["linux", "redhat", "gnubash"]},
+      {"name": "Code", "text": "Python, Go, Git", "icons": ["python", "go", "git"]},
+      {"name": "Build", "text": "CI pipelines", "icons": ["githubactions", "teamcity"]},
+      {"name": "Test", "text": "Quality gates", "icons": ["sonarqube"]},
+      {"name": "Secure", "text": "SAST, SCA, scanning", "icons": ["trivy", "falco"]},
+      {"name": "Package", "text": "Images and charts", "icons": ["docker", "helm"]},
+      {"name": "Provision", "text": "Infrastructure as code", "icons": ["terraform", "ansible"]},
+      {"name": "Secrets", "text": "Vault, ESO, TLS", "icons": ["vault"]},
+      {"name": "Deploy", "text": "GitOps", "icons": ["argo", "kubernetes"]},
+      {"name": "Orchestrate", "text": "Container platforms", "icons": ["kubernetes", "redhatopenshift"]},
+      {"name": "Observe", "text": "Metrics and logs", "icons": ["prometheus", "grafana", "elastic"]},
+      {"name": "Respond", "text": "SRE, incidents, RCA", "icons": ["dynatrace"]},
+      {"name": "Optimize", "text": "FinOps, rightsizing", "icons": ["amazonaws", "googlecloud"]},
+      {"name": "AI infrastructure", "text": "GPU workloads", "icons": ["nvidia", "modal"]},
+      {"name": "AI security", "text": "2027 focus: LLM security", "icons": ["shield"], "upcoming": true}
+    ]
+  },
+
+  "facts": [
+    {"icon": "clock", "color": "green", "title": "3+ years", "text": "Cloud and DevOps"},
+    {"icon": "cap", "color": "blue", "title": "BS Computer Science", "text": "COMSATS, Islamabad"},
+    {"icon": "bat", "color": "amber", "title": "Cricket", "text": "Left-arm wrist spin, lefty"},
+    {"icon": "mic", "color": "violet", "title": "Community", "text": "Content, events, talks"}
+  ],
+
+  "specializations": [
+    {"scene": "security", "verb": "I secure", "title": "Cloud and pipelines", "text": "Audits, secrets and shift-left DevSecOps"},
+    {"scene": "platform", "verb": "I run", "title": "Kubernetes platforms", "text": "Containers, OpenShift and hardened clusters"},
+    {"scene": "delivery", "verb": "I automate", "title": "Software delivery", "text": "CI/CD, GitOps, MLOps and infra as code"},
+    {"scene": "reliability", "verb": "I protect", "title": "Production uptime", "text": "SRE, observability and incident response"},
+    {"scene": "architecture", "verb": "I design", "title": "Cloud architecture", "text": "Multi-cloud and on-prem solutions"},
+    {"scene": "ai", "verb": "I build", "title": "AI infrastructure", "text": "GPU workloads with cost under control"}
+  ],
+
+  "stack": [
+    {"name": "Cloud platforms", "tools": [["Private cloud", "server"], ["AWS", "amazonaws"], ["Azure", "microsoftazure"], ["GCP", "googlecloud"], ["RunPod", "gpu"], ["Vast.ai", "gpu"], ["Modal", "modal"]]},
+    {"name": "Security", "tools": [["Vault", "vault"], ["Trivy", "trivy"], ["SonarQube", "sonarqube"], ["Falco", "falco"]]},
+    {"name": "Containers", "tools": [["Docker", "docker"], ["Kubernetes", "kubernetes"], ["OpenShift", "redhatopenshift"], ["Helm", "helm"], ["Kustomize", "kubernetes"]]},
+    {"name": "CI/CD and GitOps", "tools": [["Argo CD", "argo"], ["GH Actions", "githubactions"], ["TeamCity", "teamcity"]]},
+    {"name": "IaC and automation", "tools": [["Ansible", "ansible"], ["Terraform", "terraform"], ["Linux", "linux"], ["Shell", "gnubash"]]},
+    {"name": "Observability", "tools": [["Prometheus", "prometheus"], ["Grafana", "grafana"], ["Dynatrace", "dynatrace"], ["ELK Stack", "elastic"], ["Loki", "grafana"]]},
+    {"name": "Languages and data", "tools": [["Python", "python"], ["Go", "go"], ["Java", "openjdk"], ["Dart", "dart"], ["FastAPI", "fastapi"], ["Express", "express"], ["MySQL", "mysql"], ["MongoDB", "mongodb"]]}
+  ],
+
+  "certifications": [
+    {"logo": "cka.svg", "title": "Kubernetes Administrator", "text": "CKA, CNCF", "date": "Aug 2026"},
+    {"logo": "terraform.png", "title": "Terraform Associate", "text": "HashiCorp Certified", "date": "Nov 2026"},
+    {"logo": "aws-saa.png", "title": "Solutions Architect", "text": "AWS Associate", "date": "Dec 2026"}
+  ],
+
+  "journey": [
+    {"logo": "arbisoft.png", "name": "Arbisoft", "color": "blue", "stops": [{"role": "SWE Intern", "date": "Jul 2023", "vehicle": "old-car"}]},
+    {"logo": "devhawks.png", "name": "DevHawks", "color": "blue", "stops": [{"role": "Backend, MLOps", "date": "Sep 2023", "vehicle": "sedan"}]},
+    {"logo": "i2c.png", "name": "i2c Inc.", "color": "orange", "stops": [
+      {"role": "SRE & Release", "date": "Feb 2025", "vehicle": "van"},
+      {"role": "Core Platform", "date": "Jun 2025", "vehicle": "truck"}
+    ]},
+    {"logo": "alethia.png", "name": "Alethia AI", "color": "green", "stops": [{"role": "AI Infrastructure", "date": "Current", "vehicle": "train"}]}
+  ],
+
+  "community": [
+    {"logo": "flutter-isb.png", "name": "Flutter Islamabad", "role": "Outreach Lead", "date": "Jul 2022"},
+    {"logo": "tedxcui.png", "name": "TEDxCUI", "role": "Founder", "date": "Dec 2022"},
+    {"logo": "gdsc.png", "name": "GDSC CUI", "role": "Campus Lead", "date": "Aug 2023"},
+    {"logo": "bytewise.png", "name": "Bytewise", "role": "Flutter Instructor", "date": "Jun 2024"},
+    {"logo": "aws-club.png", "name": "AWS Learning Club", "role": "Founding Mentor", "date": "Sep 2024"},
+    {"logo": "cnsl.png", "name": "CNS Lahore", "role": "CNCF core team", "date": "Jul 2025"},
+    {"logo": "buildables.png", "name": "Buildables", "role": "DevOps Instructor", "date": "Aug 2025"}
+  ],
+
+  "impact": [
+    {"logo": "alethia.png", "name": "Alethia AI", "role": "AI Infrastructure", "dates": "Current role", "color": "green", "items": [
+      ["Up to 50%", "lower cloud and GPU cost", "nvidia"],
+      ["40+", "services on EKS, all in Terraform", "terraform"],
+      ["~90%", "of vulnerabilities stopped pre-staging", "trivy"],
+      ["70+", "CVEs remediated from AWS audits", "amazonaws"]
+    ]},
+    {"logo": "i2c.png", "name": "i2c Inc.", "role": "Two teams", "dates": "Feb 2025 - Apr 2026", "color": "orange", "teams": [
+      {"name": "Core Platform Team", "role": "Promoted in January 2026", "dates": "Jun 2025 - Apr 2026", "items": [
+        ["35+", "Kubernetes clusters built, hardened", "kubernetes"],
+        ["100+", "CI/CD pipelines maintained", "teamcity"],
+        ["80+", "TLS certificates automated", "vault"],
+        ["ELK", "logging stack from scratch", "elastic"],
+        ["GitOps", "deployments with Argo CD", "argo"],
+        ["OpenShift", "production deployments", "redhatopenshift"]
+      ]},
+      {"name": "SRE & Release Team", "role": "Incident response, L1/L2", "dates": "Feb 2025 - Jun 2025", "items": [
+        ["27+", "scrum teams supported", "dynatrace"],
+        ["200+", "applications monitored", "redhat"],
+        ["300+", "batch processes managed", "gnubash"]
+      ]}
+    ]},
+    {"logo": "devhawks.png", "name": "DevHawks", "role": "Backend, MLOps", "dates": "Sep 2023 - Nov 2024", "color": "violet", "items": [
+      ["-50%", "deployment time", "githubactions"],
+      ["-35%", "server load", "python"],
+      ["30%", "faster API responses", "fastapi"],
+      ["-25%", "real-time latency with WebSockets", "go"]
+    ]},
+    {"logo": "arbisoft.png", "name": "Arbisoft", "role": "Software Engineer Intern", "dates": "Jul 2023 - Sep 2023", "color": "blue", "items": [
+      ["Clean code", "best practices", ""],
+      ["Patterns", "software design", ""],
+      ["Mobile", "app development", ""]
+    ]},
+    {"logo": "buildables.png", "name": "Teaching", "role": "Buildables, Bytewise", "dates": "Jun 2024 - Nov 2025", "color": "amber", "items": [
+      ["10", "Cloud and DevOps fellows trained", "kubernetes"],
+      ["20+", "Flutter fellows trained", "dart"],
+      ["5+", "student projects guided", ""]
+    ]}
+  ],
+
+  "goal": {
+    "label": "2027 goal",
+    "title": ["Cloud DevSecOps", "Solution Architect"],
+    "focus": [
+      {"icon": "eye", "title": "AI SecOps", "text": "Detect, respond"},
+      {"icon": "chat", "title": "LLM security", "text": "Protect the model"},
+      {"icon": "shield", "title": "AI security", "text": "Protect the system"}
+    ],
+    "open_to": [
+      {"icon": "bank", "color": "blue", "title": "FinTech", "text": "Regulated systems"},
+      {"icon": "chain", "color": "violet", "title": "Blockchain", "text": "Infrastructure"},
+      {"icon": "bot", "color": "green", "title": "AI platforms", "text": "Agentic AI"},
+      {"icon": "kubernetes", "color": "blue", "title": "Cloud native", "text": "Modernization"},
+      {"icon": "doc", "color": "amber", "title": "Compliance", "text": "PCI DSS, GDPR"}
+    ]
+  }
+}

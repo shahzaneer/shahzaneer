@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Certified Kubernetes Administrator badge">
+  <title>Certified Kubernetes Administrator</title>
+  <g transform="translate(200 200)" fill="#326ce5">
+    <!-- seven spokes with round handles -->
+    <g id="spoke">
+      <rect x="-11" y="-176" width="22" height="70" rx="6" />
+      <circle cx="0" cy="-172" r="18" />
+    </g>
+    <use href="#spoke" transform="rotate(51.43)" />
+    <use href="#spoke" transform="rotate(102.86)" />
+    <use href="#spoke" transform="rotate(154.29)" />
+    <use href="#spoke" transform="rotate(205.71)" />
+    <use href="#spoke" transform="rotate(257.14)" />
+    <use href="#spoke" transform="rotate(308.57)" />
+    <circle r="128" fill="none" stroke="#326ce5" stroke-width="26" />
+    <circle r="104" />
+  </g>
+  <!-- plate -->
+  <rect x="62" y="132" width="276" height="136" rx="14" fill="#fff" />
+  <rect x="72" y="142" width="256" height="116" rx="9" fill="#326ce5" />
+  <g fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="200" y="178" font-size="30" letter-spacing="3">CERTIFIED</text>
+    <text x="200" y="220" font-size="40" letter-spacing="0.5">kubernetes</text>
+  </g>
+  <rect x="86" y="230" width="228" height="22" rx="4" fill="#fff" />
+  <text x="200" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16.5" letter-spacing="2.4" fill="#326ce5">ADMINISTRATOR</text>
+</svg>
